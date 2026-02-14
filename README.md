@@ -158,15 +158,6 @@ No backend required.
 
 Specify your license here (MIT recommended for open-source projects).
 
----
-
-## 🤝 Contributions
-
-Contributions, feature requests, and suggestions are welcome.
-Feel free to fork the repository and submit pull requests.
-
----
-
 If you'd like, I can also:
 
 * Optimize this for **maximum GitHub visibility (SEO keywords)**
