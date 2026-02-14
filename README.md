@@ -1,223 +1,175 @@
-# process_data_visualization
+# 🧪 Chemical Plant Monitor
 
-# Chemical Plant Monitor
-
-A professional web-based application for creating Process Flow Diagrams (PFD) and monitoring chemical plant data in real-time.
-
-## 🚀 Live Demo
-
-Visit: **https://[your-username].github.io/[repository-name]/**
-
-Click on `index.html` to launch the application.
-
-## ✨ Features
-
-### PFD Builder
-
-- **Drag-and-drop equipment library**: Feed, Product, Reactor, Separator, Tank, Heater, Cooler, Heat Exchanger, Pump, Valve, Mixer
-- **Stream connections**: Connect equipment with labeled process streams
-- **Interactive canvas**: Pan, zoom, and organize your process flow diagram
-- **Save & Load**: Single-file save/load with embedded data in PNG format
-
-### Data Monitoring
-
-- **CSV data upload**: Upload time-series data for each stream
-- **Live plotting**: Sequential data plotting with pause/resume controls
-- **Multi-metric visualization**: Temperature, Pressure, Flow Rate, Concentration
-- **Statistical analysis**: Real-time statistics calculation (avg, std, min, max)
-
-### Multi-Stream Comparison
-
-- **Overlay multiple streams**: Compare up to 10 streams simultaneously
-- **Data normalization**: Optional data normalization for comparison
-- **Interactive charts**: Zoom, pan, and export charts as PNG
-- **Stream statistics**: View statistics for all selected streams
-
-### Advanced Features
-
-- **Fullscreen mode**: Immersive fullscreen experience with automatic persistence
-- **Responsive design**: Professional dark theme with modern UI
-- **Real-time updates**: 100ms update rate for smooth data visualization
-- **Export capabilities**: Save PFD diagrams and charts as PNG images
-
-## 📦 Sample Files Included
-
-This repository includes sample files to help you get started:
-
-- **`sample_stream_data.csv`** - Sample time-series data for testing (1000 data points)
-- **`sample_reactor_data.csv`** - Sample reactor stream data with realistic values
-- **`sample_pfd.png`** - Example Process Flow Diagram with embedded configuration
-
-## 🎯 Quick Start
-
-### Option 1: GitHub Pages (Recommended)
-
-1. Fork or clone this repository
-2. Go to repository Settings → Pages
-3. Select "Deploy from a branch" → main branch → / (root)
-4. Visit `https://[your-username].github.io/[repository-name]/`
-
-### Option 2: Local Usage
-
-1. Download `index.html`
-2. Open directly in your web browser
-3. No installation or server required!
-
-## 📊 Using Sample Data
-
-### Loading Sample CSV Data
-
-1. Open the application
-2. Create a PFD or use equipment from the palette
-3. Click on a stream line to select it
-4. Click the "📊 Upload CSV" button
-5. Select `sample_stream_data.csv` or `sample_reactor_data.csv`
-6. Click "Plot" to start visualizing the data
-
-### CSV File Format
-
-Your CSV files should follow this format:
-
-```csv
-index,temperature,pressure,flowrate,concentration
-0,298.5,101.3,150.2,0.85
-1,299.1,101.5,151.0,0.86
-2,298.8,101.2,149.8,0.84
-...
-```
-
-- **index**: Sequential data point number
-- **temperature**: Temperature in °C or K
-- **pressure**: Pressure in bar or kPa
-- **flowrate**: Flow rate in m³/h or L/min
-- **concentration**: Concentration (0-1 or 0-100)
-
-### Loading Sample PFD
-
-1. Click "📁 Load PFD" button
-2. Select `sample_pfd.png`
-3. The PFD will be loaded with all equipment and connections
-4. Upload CSV data to streams to start monitoring
-
-## 🎮 Controls & Shortcuts
-
-### Fullscreen
-
-- **Button**: Click "Fullscreen" in top-right header
-- **Keyboard**: Press `F` key
-- **Exit**: Press `ESC` key
-- **Auto-persist**: Stays in fullscreen even when uploading files
-
-### PFD Canvas
-
-- **Pan**: Click and drag on canvas
-- **Add Equipment**: Drag from equipment palette
-- **Connect Streams**: Click equipment to create connections
-- **Delete**: Select and press Delete key
-
-### Charts
-
-- **Zoom**: Scroll wheel or zoom controls
-- **Pan**: Click and drag
-- **Reset**: Double-click or reset button
-- **Download**: Camera icon to save as PNG
-
-## 🔧 Technical Details
-
-### Built With
-
-- **HTML5 Canvas** for PFD rendering
-- **Chart.js** for real-time data visualization
-- **Plotly.js** for multi-stream comparison
-- **Pure JavaScript** - no frameworks required
-
-### Browser Support
-
-- Chrome/Edge (Recommended)
-- Firefox
-- Safari
-- Opera
-
-### Performance
-
-- 100ms update rate for smooth real-time visualization
-- Optimized rendering for large datasets (1000+ points)
-- Efficient memory management for multiple streams
-
-## 📱 Features in Detail
-
-### Persistent Fullscreen Mode
-
-The application maintains fullscreen mode even when file dialogs are opened:
-
-- Browser temporarily exits fullscreen for file dialog (security requirement)
-- App automatically re-enters fullscreen after file selection
-- Provides uninterrupted monitoring and presentation experience
-- Press ESC to permanently exit fullscreen
-
-### Multi-Stream Analysis
-
-Compare multiple process streams simultaneously:
-
-1. Click "🔀 Multi-View" in the header
-2. Select streams from the dropdown
-3. Choose metric to visualize (Temperature, Pressure, Flow Rate, Concentration)
-4. Toggle normalization for easier comparison
-5. View statistics for each stream
-6. Export comparison charts
-
-### PFD Builder
-
-Create professional process flow diagrams:
-
-- 12+ equipment types with realistic symbols
-- Color-coded streams (Feed: green, Product: blue, intermediate: cyan)
-- Stream labels with automatic positioning
-- Save/load with embedded JSON data in PNG format
-- Pan and zoom for large diagrams
-
-## 🛠️ Customization
-
-You can customize the application by modifying `index.html`:
-
-- **Colors**: Edit CSS variables for theme colors
-- **Update Rate**: Change data plotting interval
-- **Equipment Library**: Add custom equipment types
-- **Metrics**: Add additional measurement parameters
-
-## 📄 License
-
-This project is provided as-is for educational and professional use.
-
-## 🤝 Contributing
-
-Contributions are welcome! Feel free to:
-
-- Report bugs
-- Suggest new features
-- Submit pull requests
-- Share your use cases
-
-## 📞 Support
-
-For issues or questions:
-- Open an issue on GitHub
-- Check existing issues for solutions
-- Review the documentation above
-
-## 🎓 Use Cases
-
-Perfect for:
-
-- Chemical engineering education
-- Process design and optimization
-- Plant monitoring and control
-- Data analysis and visualization
-- Presentations and demonstrations
-- Research and development
+A web-based process visualization and monitoring tool for chemical engineers.
+Build interactive Process Flow Diagrams (PFDs) and analyze time-series stream data — all directly in your browser.
 
 ---
 
-**Made with ❤️ for Chemical Engineers**
+## 🚀 Live Demo
 
-*Real-time Process Monitoring & Visualization*
+> Deploy easily using **GitHub Pages** — no installation required.
+
+---
+
+## 📌 About the Project
+
+Chemical Plant Monitor combines:
+
+* 🏗 **Interactive PFD Builder**
+* 📈 **Time-Series Data Visualization System**
+
+Users can design process flowsheets using drag-and-drop equipment icons and upload real operating data (CSV format) to visualize stream behavior in real time.
+
+The entire application runs client-side in the browser.
+
+---
+
+## ✨ Features
+
+### 🔹 Process Flow Diagram (PFD) Builder
+
+* Drag-and-drop equipment from equipment library
+* Connect units using streams
+* Visual stream arrows
+* Save PFD for future use
+
+### 🔹 Time-Series Data Monitoring
+
+* Upload CSV files per stream
+* Plot multiple variables simultaneously
+* Compare multiple streams
+* Real-time statistics display
+* Data normalization
+* Fullscreen visualization mode
+
+### 🔹 Export & Sharing
+
+* Export charts
+* Export PFD diagrams
+* Browser-based (ideal for GitHub Pages hosting)
+
+---
+
+## 📊 Supported Variables (Current Version)
+
+The application is currently in the **development stage** and supports:
+
+* Temperature
+* Pressure
+* Flow Rate
+* Concentration
+
+⚠️ These 4 variables are currently hard-coded.
+✅ Any number of streams is supported.
+
+---
+
+## 🛠 How to Use
+
+### 1️⃣ Build Your PFD
+
+1. Open the application.
+2. Drag equipment (reactors, pumps, separators, etc.) onto the canvas.
+3. Connect units using stream elements.
+4. Click **Save** to store your PFD.
+
+---
+
+### 2️⃣ Upload Stream Data
+
+1. Click on a stream arrow.
+2. Upload a CSV file containing time-series data.
+3. Click **Plot** to visualize.
+
+CSV must contain time-based data for:
+
+* Temperature
+* Pressure
+* Flow Rate
+* Concentration
+
+---
+
+## 📂 Example CSV Format
+
+```csv
+Time,Temperature,Pressure,FlowRate,Concentration
+0,350,5.2,10,0.85
+1,355,5.1,10.5,0.83
+2,360,5.3,11,0.80
+```
+
+---
+
+## 🎯 Use Cases
+
+* Process monitoring
+* Chemical engineering education
+* Academic demonstrations
+* Plant optimization studies
+* Research visualization
+* Technical presentations
+
+---
+
+## 🌐 Deployment
+
+This project is fully browser-based and can be deployed via:
+
+* GitHub Pages
+* Netlify
+* Vercel
+* Any static hosting platform
+
+No backend required.
+
+---
+
+## 🔧 Current Limitations
+
+* Only 4 predefined variables supported
+* Development-stage architecture
+* No database integration yet
+
+---
+
+## 📌 Roadmap (Planned Improvements)
+
+* Dynamic variable selection
+* Backend data storage
+* Real-time sensor integration
+* Stream comparison analytics
+* Alarm system for parameter limits
+* Export to PDF
+
+---
+
+## 👨‍🔬 Target Users
+
+* Chemical Engineers
+* Process Engineers
+* Engineering Students
+* Researchers
+* Process Optimization Teams
+
+---
+
+## 📜 License
+
+Specify your license here (MIT recommended for open-source projects).
+
+---
+
+## 🤝 Contributions
+
+Contributions, feature requests, and suggestions are welcome.
+Feel free to fork the repository and submit pull requests.
+
+---
+
+If you'd like, I can also:
+
+* Optimize this for **maximum GitHub visibility (SEO keywords)**
+* Add **badges (build, license, deploy, version)**
+* Write a short **technical architecture section**
+* Create a professional project description for your CV / LinkedIn**
